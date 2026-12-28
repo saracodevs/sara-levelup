@@ -133,13 +133,12 @@ if(tab==='home'){m.innerHTML=`<div class="content"><div>${card(`<h2>Bem-vinda de
 else if(tab==='training'){let d=dayNames[new Date().getDay()];let chosen=d;function workoutName(day){return templates[day]?.title||db.customDays?.[day]||''}m.innerHTML=`<h2>⚔️ CAMPO DE TREINAMENTO</h2><p class="desc">Escolha qualquer dia da semana. Sábado e domingo são livres: você escolhe o grupo muscular ou tipo de treino e recebe bônus de XP se registrar uma sessão.</p><div class="daygrid">${dayNames.map(x=>`<button class="day ${x===chosen?'active':''}" data-day="${x}">${x.slice(0,3).toUpperCase()}</button>`).join('')}</div><div id="workoutPanel"></div>${card(`<h3>HISTÓRICO DE TREINOS E CARGAS</h3><div id="trainingHistory"></div>`,true)}${card(`<b>⚠️ Protocolo de segurança</b><p class="tiny">A divisão sugerida é apenas uma estrutura inicial, não prescrição. Por conta do histórico de lesão no joelho e dor no pulso, valide exercícios e movimentos com profissional antes de executar ou aumentar cargas. Não treine com dor.</p>`,true)}`;
 function last(name){let a=[];db.trainings.forEach(t=>t.entries.forEach(e=>{if(e.name===name&&e.load>0)a.push({load:e.load,date:t.date})}));a.sort((x,y)=>x.date.localeCompare(y.date));return a.at(-1)}
 
-async function fetchExerciseLibrary(){
-  if(window.__saraExerciseLibrary) return window.__saraExerciseLibrary;
-  window.__saraExerciseLibrary = fetch('https://oss.exercisedb.dev/api/v1/exercises?limit=1500')
-    .then(r=>{if(!r.ok) throw new Error('Não foi possível carregar a biblioteca agora.'); return r.json();})
-    .then(j=>j.data || j.exercises || j.results || [])
-    .catch(err=>{window.__saraExerciseLibrary=null; throw err;});
-  return window.__saraExerciseLibrary;
+async function searchExerciseLibrary(term){
+  const url='https://oss.exercisedb.dev/api/v1/exercises/search?search='+encodeURIComponent(term);
+  const response=await fetch(url,{method:'GET',headers:{'Accept':'application/json'}});
+  if(!response.ok) throw new Error('API indisponível ('+response.status+').');
+  const json=await response.json();
+  return Array.isArray(json.data)?json.data:Array.isArray(json.exercises)?json.exercises:Array.isArray(json.results)?json.results:[];
 }
 function normExercise(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
 const demoAliases={
@@ -186,11 +185,12 @@ async function showDemo(name,slot,btn){
   if(slot.classList.contains('open')){slot.classList.remove('open');btn.textContent='▶ VER GIF';return;}
   slot.classList.add('open');slot.innerHTML='<div class="demo-loading">Carregando demonstração animada…</div>';btn.textContent='FECHAR GIF';
   try{
-    const library=await fetchExerciseLibrary();
-    const aliases=aliasesFor(name).map(normExercise);
+    const aliases=aliasesFor(name);
     let match=null;
-    for(const alias of aliases){
-      match=library.find(x=>normExercise(x.name)===alias) || library.find(x=>normExercise(x.name).includes(alias) || alias.includes(normExercise(x.name)));
+    for(const term of aliases){
+      const results=await searchExerciseLibrary(term);
+      const alias=normExercise(term);
+      match=results.find(x=>normExercise(x.name)===alias) || results.find(x=>normExercise(x.name).includes(alias) || alias.includes(normExercise(x.name)));
       if(match && match.gifUrl) break;
       match=null;
     }
