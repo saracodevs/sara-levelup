@@ -1,0 +1,9 @@
+SARA.LEVELUP RPG v4
+Inclui: avatar original de guerreira morena; evolução visual por níveis/XP; treino de segunda a domingo; fim de semana customizável com +25 XP bônus (total 55 XP); registro de séries, reps e cargas; leitura com cadastro de livro, páginas por dia e faixas de XP (11-20=10, 21-30=20, >30=30); cardápio semanal editável; lista de compras interativa; estudos e missões.
+Dados ficam no navegador via localStorage. Backup/conta/sincronização em nuvem ainda não implementados.
+Publicação GitHub Pages: subir todos os arquivos na raiz do repositório > Settings > Pages > Deploy from a branch > main > /(root) > Save.
+Treino é modelo organizacional, não prescrição. Validar com profissional por histórico de joelho/pulso; não executar movimentos dolorosos.
+
+Mobile-first: layout adaptado para iPhone, com personagem e perfil lado a lado, status compacto, botões maiores, campos de formulário com tamanho adequado ao iOS e navegação fixa inferior com safe-area. O mesmo HTML também se adapta a desktop.
+
+Versao visual atualizada: guerreira 3D em PNG com fundo transparente e enquadramento completo (sem recorte).

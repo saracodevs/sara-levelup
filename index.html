@@ -1,0 +1,141 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#100d1b"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="sara.levelup"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><title>sara.levelup · RPG</title>
+<style>
+:root{--bg:#090812;--panel:#141222;--panel2:#1b1730;--line:#49365f;--purple:#a56bff;--pink:#ed78d9;--gold:#f4cc77;--cyan:#79dff2;--green:#86e2b3;--txt:#f8f3ff;--muted:#b4a9c8}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#42245d,#141020 42%,#080810 100%);color:var(--txt);font:13px system-ui,-apple-system,sans-serif;padding-bottom:85px}button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{max-width:1180px;margin:auto;padding:12px}.top{display:flex;justify-content:space-between;align-items:center;padding:12px 15px;border:1px solid var(--line);border-radius:13px;background:#0d0c17}.logo{font-weight:950;letter-spacing:1px;font-size:16px}.logo span{color:var(--purple)}.topstats{color:var(--gold);font-weight:800}.hero{display:grid;grid-template-columns:210px minmax(220px,1fr) 260px;gap:12px;margin-top:12px;border:1px solid #5b407a;border-radius:18px;overflow:hidden;background:#100e1b;min-height:430px;box-shadow:0 16px 45px #0008}.profile{padding:17px;background:linear-gradient(#21162f,#12111e)}.profile h1{font-size:28px;line-height:1;margin:12px 0 5px}.profile h1 span{color:#d38cff}.tag{display:inline-block;background:#793ba1;color:white;padding:4px 8px;border-radius:4px;font-size:9px;font-weight:900}.muted{color:var(--muted)}.small{font-size:10px;line-height:1.5}.warriorbox{position:relative;min-height:430px;display:flex;align-items:end;justify-content:center;overflow:hidden;background:radial-gradient(circle at 50% 35%,#744c91,#332345 50%,#141020 85%)}.moon{position:absolute;top:35px;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff0ff,#bd9fe8 55%,#5a3b75);opacity:.35;box-shadow:0 0 70px #b77bff}.warrior{position:relative;z-index:1;height:100%;max-height:430px;width:100%;max-width:520px;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 10px 24px #0009);transition:filter .5s}.evolveGlow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 40%,#c477ff22,transparent 60%)}.warriorcaption{position:absolute;z-index:2;bottom:13px;text-align:center;font-weight:900;letter-spacing:2px;text-shadow:0 2px 9px black}.status{padding:15px;background:linear-gradient(#19152a,#100f1b)}.status h3{font-size:11px;letter-spacing:1.5px;color:#d8c1ff;margin:2px 0 9px}.bar{height:9px;border-radius:99px;background:#393049;overflow:hidden;margin:7px 0}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--purple),var(--pink));width:0}.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.stat{padding:9px;border:1px solid #3f3454;border-radius:9px;background:#211b31}.stat b{display:block;font-size:17px}.stat span{font-size:9px;color:var(--muted)}.evolution{display:flex;gap:5px;margin-top:10px}.stage{flex:1;text-align:center;padding:7px 3px;border:1px solid #433652;border-radius:7px;font-size:9px;color:#aaa}.stage.active{border-color:var(--pink);color:white;background:#4b2a66;box-shadow:0 0 12px #a56bff55}.tabs{display:flex;gap:6px;overflow:auto;margin:13px 0}.tab{white-space:nowrap;background:#151222;border:1px solid #443451;color:#c8bbd8;padding:9px 12px;border-radius:8px;font-size:10px}.tab.active{background:#743ca5;border-color:#d18bff;color:white;font-weight:900}.content{display:grid;grid-template-columns:1fr 1fr;gap:10px}.card{background:linear-gradient(145deg,#191529,#11101c);border:1px solid #413350;border-radius:13px;padding:13px;margin:8px 0}.wide{grid-column:1/-1}h2{font-size:17px;margin:2px 0 6px}h3{font-size:12px;margin:10px 0 6px}.desc{font-size:11px;color:var(--muted);line-height:1.5;margin:0 0 10px}.btn{border:0;border-radius:8px;background:linear-gradient(90deg,#8d50e6,#bc61d9);color:white;font-weight:900;padding:9px 12px;font-size:10px}.btn.alt{background:#28223a;border:1px solid #55436d}.btn.full{width:100%}label{display:block;color:#b9adc9;font-size:10px;margin-top:6px}input,select,textarea{width:100%;background:#0c0b14;border:1px solid #40354f;color:white;border-radius:8px;padding:9px;margin:4px 0 7px;font-size:11px}.daygrid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.day{background:#171321;border:1px solid #483653;color:#c9bfd8;border-radius:7px;padding:9px 2px;font-size:10px}.day.active{background:#743e9f;color:white;border-color:#d08bff}.exrow{display:grid;grid-template-columns:1fr 48px 55px 62px;gap:5px;align-items:center;margin:6px 0}.exrow input{margin:0;padding:7px 4px}.exrow b{font-size:10px}.pill{border:1px solid #72528c;color:#dfc9ff;border-radius:99px;padding:3px 7px;font-size:9px}.row{display:flex;justify-content:space-between;align-items:center;gap:8px}.tiny{font-size:9px;color:var(--muted);line-height:1.5}.listrow{display:flex;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid #30283d;font-size:11px}.listrow input{width:16px;margin:0}.menu-day{padding:8px 0;border-bottom:1px solid #352b43}.menu-day b{font-size:11px}.history{display:grid;grid-template-columns:1fr auto auto;gap:8px;padding:7px 0;border-bottom:1px solid #30283d;font-size:10px}.mobileNav{display:none}
+@media(max-width:780px){.hero{grid-template-columns:1fr 1fr}.profile{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:8px}.profile h1{font-size:22px}.profile .small{align-self:center}.warriorbox{min-height:330px}.warrior{height:330px;max-height:330px;object-fit:contain;object-position:center bottom}.status{padding:12px}.content{grid-template-columns:1fr}.wide{grid-column:auto}}
+@media(max-width:480px){.wrap{padding:7px}.hero{grid-template-columns:1fr}.profile{grid-template-columns:1fr 1fr}.warriorbox{min-height:310px}.warrior{height:310px;max-height:310px;object-fit:contain;object-position:center bottom}.status{border-top:1px solid var(--line)}.daygrid{gap:3px}.day{font-size:9px;padding:8px 1px}.exrow{grid-template-columns:minmax(90px,1fr) 42px 48px 52px}.top{padding:10px}.logo{font-size:13px}}
+
+/* MOBILE-FIRST ADAPTATION — iPhone */
+@media (max-width: 600px) {
+  body { padding-bottom: calc(94px + env(safe-area-inset-bottom)); }
+  .wrap { padding: 8px 8px calc(10px + env(safe-area-inset-bottom)); }
+  .top { position:sticky; top:0; z-index:20; border-radius:0 0 13px 13px; margin:-8px -8px 9px; padding:10px 12px; background:#0d0c17f5; backdrop-filter:blur(14px); }
+  .logo { font-size:14px; }
+  .topstats { font-size:10px; }
+  .hero {
+    grid-template-columns: 38% minmax(0, 62%);
+    gap:0;
+    min-height:0;
+    border-radius:15px;
+  }
+  .profile {
+    grid-column:auto;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    gap:8px;
+    padding:11px 8px;
+    border-right:1px solid var(--line);
+  }
+  .profile h1 { font-size:clamp(19px,6vw,25px); margin:8px 0 4px; }
+  .profile .tag { font-size:8px; padding:4px 5px; }
+  .profile .small { font-size:9px; line-height:1.4; }
+  .warriorbox { min-height:250px; height:250px; }
+  .warrior { height:250px; width:100%; object-position:50% 15%; }
+  .warriorcaption { font-size:9px; bottom:8px; letter-spacing:1px; }
+  .status {
+    grid-column:1/-1;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:8px 12px;
+    padding:11px;
+    border-top:1px solid var(--line);
+  }
+  .status > h3:first-child { grid-column:1/-1; margin-bottom:0; }
+  .status > .row, .status > .bar, .status > .tiny, .status > h3:last-of-type, .status > .evolution { grid-column:1/-1; }
+  .status .statgrid { margin-top:0 !important; }
+  .status .evolution { margin-top:0; }
+  .stage { padding:6px 2px; font-size:8px; }
+  .tabs {
+    position:fixed;
+    z-index:50;
+    left:0; right:0; bottom:0;
+    margin:0;
+    padding:7px 4px calc(7px + env(safe-area-inset-bottom));
+    display:grid;
+    grid-template-columns:repeat(6,minmax(0,1fr));
+    gap:3px;
+    overflow:visible;
+    border-top:1px solid #594176;
+    background:#0b0914f2;
+    backdrop-filter:blur(16px);
+  }
+  .tab {
+    min-width:0;
+    padding:8px 2px;
+    border-radius:8px;
+    font-size:8px;
+    line-height:1.2;
+    white-space:normal;
+    overflow-wrap:anywhere;
+  }
+  .content { grid-template-columns:1fr; gap:0; }
+  .wide { grid-column:auto; }
+  .card { padding:12px; margin:7px 0; border-radius:12px; }
+  h2 { font-size:16px; }
+  h3 { font-size:11px; }
+  .desc { font-size:11px; }
+  .daygrid { grid-template-columns:repeat(7,minmax(0,1fr)); gap:3px; }
+  .day { min-height:38px; padding:7px 1px; font-size:8px; }
+  .exrow { grid-template-columns:minmax(0,1fr) 42px 48px 55px; gap:4px; }
+  .exrow b { font-size:9px; line-height:1.25; }
+  .exrow input { min-width:0; padding:8px 3px; font-size:10px; }
+  input, select, textarea { font-size:16px; padding:10px; }
+  .btn { min-height:40px; font-size:10px; }
+  .history { grid-template-columns:minmax(0,1fr) auto; }
+  .history > :last-child { grid-column:2; }
+}
+@media (max-width: 370px) {
+  .hero { grid-template-columns: 40% 60%; }
+  .warriorbox, .warrior { height:220px; min-height:220px; }
+  .profile h1 { font-size:18px; }
+  .status .stat b { font-size:15px; }
+  .tab { font-size:7px; }
+  .exrow { grid-template-columns:minmax(0,1fr) 37px 43px 48px; }
+}
+
+</style></head><body><div class="wrap">
+<header class="top"><div class="logo">sara.<span>levelup</span> <small class="muted">/ RPG</small></div><div class="topstats">✦ <span id="topxp">0</span> XP　◈ <span id="leveltop">LV. 1</span></div></header>
+<section class="hero"><aside class="profile"><div><span class="tag">EPIC · PLAYER</span><h1>SARA<br><span>LEVEL UP</span></h1><div class="small">✦ GUERREIRA · BUILD / LEARN / EVOLVE</div></div><p class="small muted">Sua jornada de evolução em força, conhecimento, leitura e autocuidado. Cada conquista fortalece sua personagem.</p></aside>
+<div class="warriorbox"><div class="moon"></div><img class="warrior" id="warrior" src="warrior.png" alt="Guerreira morena"><div class="evolveGlow"></div><div class="warriorcaption" id="warriorTitle">GUERREIRA INICIANTE</div></div>
+<aside class="status"><h3>HERO STATUS</h3><div class="row"><b id="level">NÍVEL 1 · INICIANTE</b><span class="tiny" id="xp">0/500 XP</span></div><div class="bar"><i id="xpbar"></i></div><div class="tiny">PRÓXIMA EVOLUÇÃO</div><div class="statgrid" style="margin-top:12px"><div class="stat"><b id="stTrain">0</b><span>TREINOS</span></div><div class="stat"><b id="stBooks">0</b><span>LIVROS</span></div><div class="stat"><b id="stPages">0</b><span>PÁGINAS LIDAS</span></div><div class="stat"><b id="stStudy">0</b><span>ESTUDOS</span></div></div><h3 style="margin-top:14px">EVOLUÇÃO DA GUERREIRA</h3><div class="evolution"><div class="stage" id="stage1">I<br>Iniciante</div><div class="stage" id="stage2">II<br>Exploradora</div><div class="stage" id="stage3">III<br>Veterana</div><div class="stage" id="stage4">IV<br>Lendária</div></div></aside></section>
+<nav class="tabs"><button class="tab active" data-tab="home">PERFIL</button><button class="tab" data-tab="training">TREINAMENTO</button><button class="tab" data-tab="reading">LEITURA</button><button class="tab" data-tab="food">ALIMENTAÇÃO</button><button class="tab" data-tab="quests">MISSÕES</button><button class="tab" data-tab="growth">ESTUDOS</button></nav>
+<main id="main"></main></div>
+<script>
+const KEY='sara-levelup-rpg-v4';const $=s=>document.querySelector(s);let db=load();function load(){try{return Object.assign({xp:0,trainings:[],books:[],reading:[],food:{},shopping:[],quests:{},studies:[]},JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){return {xp:0,trainings:[],books:[],reading:[],food:{},shopping:[],quests:{},studies:[]}}}
+function save(){localStorage.setItem(KEY,JSON.stringify(db));header()}function today(){let d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}function month(){return today().slice(0,7)}function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function level(){return Math.floor(db.xp/500)+1}function header(){let lv=level(),p=db.xp%500;$('#topxp').textContent=db.xp;$('#leveltop').textContent='LV. '+lv;$('#level').textContent='NÍVEL '+lv+' · '+(lv<5?'INICIANTE':lv<10?'EXPLORADORA':lv<20?'VETERANA':'LENDÁRIA');$('#xp').textContent=p+' / 500 XP';$('#xpbar').style.width=(p/500*100)+'%';$('#stTrain').textContent=db.trainings.length;$('#stBooks').textContent=db.books.filter(b=>b.done).length;$('#stPages').textContent=db.reading.reduce((a,x)=>a+x.pages,0);$('#stStudy').textContent=db.studies.length;let stage=lv<5?1:lv<10?2:lv<20?3:4;for(let i=1;i<=4;i++)$('#stage'+i).classList.toggle('active',i===stage);$('#warriorTitle').textContent=['','GUERREIRA INICIANTE','GUERREIRA EXPLORADORA','GUERREIRA VETERANA','GUERREIRA LENDÁRIA'][stage];$('#warrior').style.filter=stage===1?'saturate(.8)':stage===2?'saturate(1.05) drop-shadow(0 0 9px #a56bff)':stage===3?'saturate(1.2) drop-shadow(0 0 17px #bd73ff)':'saturate(1.35) drop-shadow(0 0 25px #ef78d9)'}
+let tab='home';function nav(t){tab=t;document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('active',b.dataset.tab===t));render()}document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>nav(b.dataset.tab));
+const dayNames=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];const templates={'Segunda':{title:'Costas + bíceps',items:['Puxada na frente','Remada sentada','Remada unilateral','Rosca bíceps','Rosca martelo']},'Terça':{title:'Pernas + glúteos',items:['Leg press (se liberado)','Mesa flexora','Elevação pélvica','Abdução de quadril','Panturrilha']},'Quarta':{title:'Peito + ombros + tríceps',items:['Supino máquina','Crucifixo máquina','Elevação lateral','Tríceps corda','Desenvolvimento máquina']},'Quinta':{title:'Core + cardio leve',items:['Dead bug','Bird dog','Prancha adaptada','Caminhada ou bicicleta leve']},'Sexta':{title:'Pernas + glúteos B',items:['Mesa flexora','Elevação pélvica','Abdução de quadril','Agachamento adaptado (se liberado)']}};
+const menu=[['Segunda','Frango grelhado, arroz, feijão e cenoura','Sanduíche de frango desfiado'],['Terça','Carne moída, purê de batata e alface','Omelete com pão e salada'],['Quarta','Frango, arroz, feijão e beterraba','Wrap de frango e alface'],['Quinta','Carne em tiras, aipim e cenoura','Sanduíche de omelete'],['Sexta','Frango assado, arroz, feijão e salada','Batata recheada com frango'],['Sábado','Carne grelhada, batata e alface','Omelete com queijo e pão'],['Domingo','Frango de forno, arroz, feijão e legumes','Jantar simples de sobras / sanduíche']];
+function card(s,wide=false){return `<section class="card ${wide?'wide':''}">${s}</section>`}
+function render(){header();let m=$('#main');
+if(tab==='home'){m.innerHTML=`<div class="content"><div>${card(`<h2>Bem-vinda de volta, guerreira! ✦</h2><p class="desc">Sua central de comando reúne corpo, mente, leitura e autocuidado.</p><div class="bar"><i style="width:${db.xp%500/5}%"></i></div><div class="tiny">${db.xp} XP acumulados · Nível ${level()}</div>`,true)}${card(`<b>⚔️ Training arc</b><p class="desc">Treinos de segunda a domingo, cargas e histórico.</p><button class="btn" onclick="nav('training')">ABRIR TREINAMENTO</button>`)}${card(`<b>📖 Reading quest</b><p class="desc">Cadastre livros e registre páginas lidas a cada dia.</p><button class="btn" onclick="nav('reading')">ABRIR BIBLIOTECA</button>`)}</div><div>${card(`<b>🥗 Alimentação & compras</b><p class="desc">Cardápio semanal e lista de compras editável.</p><button class="btn" onclick="nav('food')">ABRIR ALIMENTAÇÃO</button>`)}${card(`<b>💻 Knowledge core</b><p class="desc">SQL, Databricks e Power BI.</p><button class="btn" onclick="nav('growth')">ABRIR ESTUDOS</button>`)}${card(`<b>✦ Regra da guilda</b><p class="tiny">XP recompensa dedicação, não restrição alimentar, perda de peso ou treino com dor. Descanso também é progresso.</p>`)}</div></div>`}
+else if(tab==='training'){let d=dayNames[new Date().getDay()];let chosen=d;function workoutName(day){return templates[day]?.title||db.customDays?.[day]||''}m.innerHTML=`<h2>⚔️ CAMPO DE TREINAMENTO</h2><p class="desc">Escolha qualquer dia da semana. Sábado e domingo são livres: você escolhe o grupo muscular ou tipo de treino e recebe bônus de XP se registrar uma sessão.</p><div class="daygrid">${dayNames.map(x=>`<button class="day ${x===chosen?'active':''}" data-day="${x}">${x.slice(0,3).toUpperCase()}</button>`).join('')}</div><div id="workoutPanel"></div>${card(`<h3>HISTÓRICO DE TREINOS E CARGAS</h3><div id="trainingHistory"></div>`,true)}${card(`<b>⚠️ Protocolo de segurança</b><p class="tiny">A divisão sugerida é apenas uma estrutura inicial, não prescrição. Por conta do histórico de lesão no joelho e dor no pulso, valide exercícios e movimentos com profissional antes de executar ou aumentar cargas. Não treine com dor.</p>`,true)}`;
+function last(name){let a=[];db.trainings.forEach(t=>t.entries.forEach(e=>{if(e.name===name&&e.load>0)a.push({load:e.load,date:t.date})}));a.sort((x,y)=>x.date.localeCompare(y.date));return a.at(-1)}
+function show(){document.querySelectorAll('[data-day]').forEach(b=>b.classList.toggle('active',b.dataset.day===chosen));let weekend=['Sábado','Domingo'].includes(chosen),p=templates[chosen];let title=weekend?(db.customDays?.[chosen]||'Treino livre — escolha abaixo'):p.title;let items=weekend?(db.customDays?.[chosen+'Items']||[]):p.items;$('#workoutPanel').innerHTML=card(`<div class="row"><div><span class="pill">${chosen.toUpperCase()}</span><h2>${title}</h2></div><span class="pill">${weekend?'+25 XP BÔNUS':' +30 XP'}</span></div>${weekend?`<label>ESCOLHA O TREINO DO DIA</label><input id="customTitle" placeholder="Ex.: Back + bíceps, peito + tríceps, cardio..." value="${esc(db.customDays?.[chosen]||'')}"><label>EXERCÍCIOS (um por linha)</label><textarea id="customItems" rows="4" placeholder="Puxada alta&#10;Remada baixa&#10;Rosca bíceps">${esc(items.join('\n'))}</textarea><button class="btn alt full" id="setCustom">SALVAR MEU TREINO</button><div class="tiny">Você pode trocar o treino sempre que quiser.</div>`:''}<div class="exrow" style="margin-top:12px"><span class="tiny">EXERCÍCIO</span><span class="tiny">SÉRIES</span><span class="tiny">REPS</span><span class="tiny">CARGA KG</span></div><div id="exerciseRows">${items.map((n,i)=>`<div class="exrow"><b>${esc(n)}</b><input id="s${i}" type="number" value="3"><input id="r${i}" value="10-12"><input id="l${i}" type="number" step=".5" placeholder="kg"></div>`).join('')}</div><label>OBSERVAÇÕES</label><textarea id="workNote" rows="2" placeholder="Como foi? Energia, técnica, adaptações..."></textarea><button class="btn full" id="saveWorkout">REGISTRAR TREINO ${weekend?'· +55 XP':'· +30 XP'}</button>`);
+if(weekend)$('#setCustom').onclick=()=>{let name=$('#customTitle').value.trim();if(!name)return alert('Escolha o nome do treino.');db.customDays=db.customDays||{};db.customDays[chosen]=name;db.customDays[chosen+'Items']=$('#customItems').value.split('\n').map(x=>x.trim()).filter(Boolean);save();show()};
+$('#saveWorkout').onclick=()=>{let rows=[...$('#exerciseRows').querySelectorAll('.exrow')];let entries=items.map((n,i)=>({name:n,sets:+$('#s'+i)?.value||0,reps:$('#r'+i)?.value||'',load:+$('#l'+i)?.value||0}));db.trainings.push({day:chosen,title,entries,date:today(),note:$('#workNote').value});db.xp+=weekend?55:30;save();render()};
+}
+document.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>{chosen=b.dataset.day;show()});show();
+let history=$('#trainingHistory');history.innerHTML=db.trainings.length?db.trainings.slice().reverse().slice(0,12).map(t=>`<div class="history"><span><b>${esc(t.title)}</b><br><span class="tiny">${t.day} · ${t.date}</span></span><span>${t.entries.length} exercícios</span><b>${t.day==='Sábado'||t.day==='Domingo'?'+55':' +30'} XP</b></div>`).join(''):'<p class="tiny">Seus treinos registrados aparecerão aqui.</p>';
+}
+else if(tab==='reading'){m.innerHTML=`<div class="content"><div>${card(`<h2>📖 BIBLIOTECA DA GUERREIRA</h2><p class="desc">Cadastre cada livro e registre quantas páginas leu em cada dia. Meta: pelo menos um livro por mês.</p><label>NOME DO LIVRO</label><input id="bookTitle" placeholder="Título"><label>AUTOR</label><input id="bookAuthor" placeholder="Autor"><label>TOTAL DE PÁGINAS</label><input id="bookTotal" type="number" min="1" placeholder="Ex.: 320"><button class="btn full" id="addBook">ADICIONAR À ESTANTE</button>`,true)}${card(`<h3>REGISTRAR LEITURA DE HOJE</h3><label>LIVRO</label><select id="readingBook">${db.books.map((b,i)=>`<option value="${i}">${esc(b.title)}</option>`).join('')}</select><label>PÁGINAS LIDAS HOJE</label><input id="pagesToday" type="number" min="1" placeholder="Ex.: 18"><button class="btn full" id="saveReading">REGISTRAR PÁGINAS E GANHAR XP</button><p class="tiny">Pontuação diária: 1–10 páginas = 0 XP; 11–20 = +10 XP; 21–30 = +20 XP; acima de 30 = +30 XP. Conta a faixa mais alta atingida por dia.</p>`,true)}</div><div>${card(`<h3>MEU HISTÓRICO DE LEITURA</h3>${db.reading.slice().reverse().map(r=>`<div class="history"><span>${esc(db.books[r.book]?.title||'Livro')}<br><span class="tiny">${r.date}</span></span><b>${r.pages} pág.</b><b class="xp">+${r.xp} XP</b></div>`).join('')||'<p class="tiny">Registre sua primeira leitura para começar.</p>'}`,true)}${card(`<h3>MINHA ESTANTE</h3>${db.books.map((b,i)=>{let n=db.reading.filter(r=>r.book===i).reduce((a,r)=>a+r.pages,0);return `<div class="menu-day"><div class="row"><b>📕 ${esc(b.title)}</b><span class="pill">${b.done?'CONCLUÍDO':'EM LEITURA'}</span></div><div class="tiny">${esc(b.author)} · ${n}/${b.total} páginas (${Math.min(100,Math.round(n/b.total*100))}%)</div><div class="bar"><i style="width:${Math.min(100,n/b.total*100)}%"></i></div><button class="btn alt" data-finish="${i}">MARCAR COMO CONCLUÍDO · +100 XP</button></div>`}).join('')||'<p class="tiny">Sua estante está vazia.</p>'}`,true)}</div></div>`;
+$('#addBook').onclick=()=>{let title=$('#bookTitle').value.trim(),total=+$('#bookTotal').value;if(!title||total<1)return alert('Informe o título e o total de páginas.');db.books.push({title,author:$('#bookAuthor').value,total,done:false});save();render()};
+$('#saveReading').onclick=()=>{let book=+$('#readingBook').value,pages=+$('#pagesToday').value;if(!db.books.length)return alert('Cadastre um livro primeiro.');if(pages<1)return alert('Informe as páginas lidas.');let already=db.reading.find(r=>r.date===today()&&r.book===book);if(already)return alert('Você já registrou a leitura deste livro hoje. Edite seu registro amanhã para manter o histórico diário simples.');let xp=pages>30?30:pages>20?20:pages>10?10:0;db.reading.push({book,pages,date:today(),xp});db.xp+=xp;save();render();alert(`Leitura registrada! +${xp} XP.`)};
+m.querySelectorAll('[data-finish]').forEach(b=>b.onclick=()=>{let x=db.books[+b.dataset.finish];if(!x.done){x.done=true;db.xp+=100;save();render()}});
+}
+else if(tab==='food'){m.innerHTML=`<h2>🥗 ALIMENTAÇÃO & PROVISÕES</h2><p class="desc">Cardápio semanal inicial com frango, carne e ovos, opções práticas para marmita e jantar leve. Ajuste as refeições conforme sua fome e rotina.</p><div class="content"><div>${card(`<h3>🍽️ CARDÁPIO DA SEMANA</h3>${menu.map((d,i)=>`<div class="menu-day"><b>${d[0]}</b><div class="tiny">Almoço: ${d[1]}</div><div class="tiny">Jantar: ${d[2]}</div></div>`).join('')}<p class="tiny">Café da manhã leve: pão/torrada com ovo ou iogurte com fruta. Lanches práticos: banana, maçã, iogurte, queijo ou ovo cozido.</p>`,true)}${card(`<h3>✎ EDITAR REFEIÇÃO</h3><label>DIA</label><select id="mealDay">${menu.map(d=>`<option>${d[0]}</option>`).join('')}</select><label>ALMOÇO</label><input id="mealLunch" placeholder="Almoço"><label>JANTAR</label><input id="mealDinner" placeholder="Jantar"><button class="btn full" id="saveMeal">SALVAR ALTERAÇÃO</button>`,true)}</div><div>${card(`<h3>🛒 LISTA DE COMPRAS DA SEMANA</h3><p class="tiny">Lista inicial editável. Marque os itens que já colocou no carrinho.</p><div id="shoppingList">${db.shopping.map((x,i)=>`<div class="listrow"><input type="checkbox" ${x.checked?'checked':''} data-shop="${i}"><span style="${x.checked?'text-decoration:line-through;opacity:.55':''}">${esc(x.name)}</span><button class="btn alt" data-del="${i}" style="margin-left:auto;padding:4px 7px">×</button></div>`).join('')}</div><label>ADICIONAR ITEM</label><input id="newItem" placeholder="Ex.: 1 kg de frango"><button class="btn full" id="addItem">ADICIONAR À LISTA</button><button class="btn alt full" id="resetShop" style="margin-top:7px">CARREGAR LISTA SUGERIDA</button>`,true)}${card(`<h3>📦 LISTA SUGERIDA</h3><p class="tiny">Proteínas: frango, carne, ovos. Base: arroz, feijão, pão, batata, aipim. Hortifruti: alface, cenoura, beterraba, banana, maçã, morango, uva, abacaxi. Complementos: iogurte, queijo.</p><p class="tiny">Sem camarão ou frutos do mar; confira rótulos e contaminação cruzada por causa da alergia relatada.</p>`,true)}</div></div>`;
+$('#saveMeal').onclick=()=>{let day=$('#mealDay').value;db.food[day]={lunch:$('#mealLunch').value,dinner:$('#mealDinner').value};save();alert('Refeições atualizadas.')};
+$('#addItem').onclick=()=>{let name=$('#newItem').value.trim();if(name){db.shopping.push({name,checked:false});save();render()}};
+$('#resetShop').onclick=()=>{db.shopping=['Frango','Carne bovina','Ovos','Arroz','Feijão','Pão integral','Batata','Aipim','Alface','Cenoura','Beterraba','Banana','Maçã','Morango','Uva','Abacaxi','Iogurte','Queijo'].map(name=>({name,checked:false}));save();render()};
+m.querySelectorAll('[data-shop]').forEach(x=>x.onchange=()=>{db.shopping[+x.dataset.shop].checked=x.checked;save()});m.querySelectorAll('[data-del]').forEach(x=>x.onclick=()=>{db.shopping.splice(+x.dataset.del,1);save();render()});
+}
+else if(tab==='quests'){let q=[['water','💧','Poção de hidratação',10],['study','💻','Estudar 25 minutos',20],['care','🌿','Pausa e recuperação',15],['sleep','🌙','Preparar o descanso',15]];let done=db.quests[today()]||{};m.innerHTML=`<h2>✦ QUADRO DE MISSÕES</h2><p class="desc">Pequenas conquistas que sustentam sua evolução.</p>`+q.map(x=>card(`<div class="row"><label style="display:flex;align-items:center;gap:8px"><input type="checkbox" data-q="${x[0]}" ${done[x[0]]?'checked':''} style="width:16px;margin:0">${x[1]} ${x[2]}</label><b class="xp">+${x[3]} XP</b></div>`)).join('')+card(`<b>MISSÃO ÉPICA MENSAL</b><p class="tiny">Concluir pelo menos um livro no mês. Cada livro concluído vale +100 XP.</p>`,true);
+m.querySelectorAll('[data-q]').forEach(el=>el.onchange=()=>{let d=db.quests[today()]||{},x=q.find(x=>x[0]===el.dataset.q);if(el.checked&&!d[x[0]]){d[x[0]]=true;db.xp+=x[3]}else if(!el.checked&&d[x[0]]){d[x[0]]=false;db.xp-=x[3]}db.quests[today()]=d;save();render()});
+}
+else if(tab==='growth'){m.innerHTML=`<h2>💻 KNOWLEDGE CORE</h2><p class="desc">Registre sessões de SQL, Databricks, Power BI ou outros aprendizados.</p>${card(`<label>ASSUNTO</label><input id="topic" placeholder="Ex.: JOIN no SQL"><label>TEMPO (MINUTOS)</label><input id="mins" type="number" placeholder="25"><button class="btn full" id="saveStudy">REGISTRAR ESTUDO · +20 XP</button>`,true)}${card(`<h3>HISTÓRICO DE ESTUDOS</h3>${db.studies.slice().reverse().map(s=>`<div class="history"><b>${esc(s.topic)}</b><span>${s.minutes} min</span><span>${s.date}</span></div>`).join('')||'<p class="tiny">Nenhum estudo registrado ainda.</p>'}`,true)}`;
+$('#saveStudy').onclick=()=>{let topic=$('#topic').value.trim(),mins=+$('#mins').value;if(!topic||mins<1)return alert('Preencha assunto e minutos.');db.studies.push({topic,minutes:mins,date:today()});db.xp+=20;save();render()};
+}}
+render();
+</script></body></html>
